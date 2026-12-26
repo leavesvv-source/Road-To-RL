@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 336" role="img" aria-label="V3d win rates on 5000 paired games per checkpoint">
+<rect width="920" height="336" rx="12" fill="#faf6ee"/>
+<g font-family="system-ui, sans-serif">
+<text x="35" y="38" font-size="21" fill="#1E3540" text-anchor="start">V3d   /   S8GATE2</text>
+<text x="565" y="37" font-size="18" fill="#155FAB" text-anchor="middle">●   10M average</text>
+<text x="779" y="37" font-size="18" fill="#A54722" text-anchor="middle">◆   Single</text>
+<path d="M104 252.6H880" stroke="#d4cebd" stroke-dasharray="4 4"/>
+<text x="88" y="258.6" font-size="16" fill="#50605c" text-anchor="end">83.5%</text>
+<path d="M104 170.6H880" stroke="#d4cebd" stroke-dasharray="4 4"/>
+<text x="88" y="176.6" font-size="16" fill="#50605c" text-anchor="end">84.0%</text>
+<path d="M104 88.6H880" stroke="#d4cebd" stroke-dasharray="4 4"/>
+<text x="88" y="94.6" font-size="16" fill="#50605c" text-anchor="end">84.5%</text>
+<text x="174" y="309" font-size="17" fill="#50605c" text-anchor="middle">10M</text>
+<text x="388" y="309" font-size="17" fill="#50605c" text-anchor="middle">20M</text>
+<text x="602" y="309" font-size="17" fill="#50605c" text-anchor="middle">30M</text>
+<text x="816" y="309" font-size="17" fill="#50605c" text-anchor="middle">40M</text>
+<polyline points="174,232.92 388,183.72 602,164.04 816,95.16" fill="none" stroke="#155FAB" stroke-width="3.5"/>
+<circle cx="174" cy="232.92" r="6" fill="#155FAB"/>
+<text x="174" y="259.91999999999996" font-size="18" fill="#155FAB" text-anchor="middle">83.62%</text>
+<circle cx="388" cy="183.72" r="6" fill="#155FAB"/>
+<text x="388" y="213.72" font-size="18" fill="#155FAB" text-anchor="middle">83.92%</text>
+<circle cx="602" cy="164.04" r="6" fill="#155FAB"/>
+<text x="602" y="149.04" font-size="18" fill="#155FAB" text-anchor="middle">84.04%</text>
+<circle cx="816" cy="95.16" r="6" fill="#155FAB"/>
+<text x="816" y="80.16" font-size="18" fill="#155FAB" text-anchor="middle">84.46%</text>
+<polyline points="174,160.76 388,157.48 602,200.12 816,144.36" fill="none" stroke="#A54722" stroke-width="3.5"/>
+<path d="M174 152.76l8 8 -8 8 -8 -8Z" fill="#A54722"/>
+<text x="174" y="145.76" font-size="18" fill="#A54722" text-anchor="middle">84.06%</text>
+<path d="M388 149.48l8 8 -8 8 -8 -8Z" fill="#A54722"/>
+<text x="388" y="142.48" font-size="18" fill="#A54722" text-anchor="middle">84.08%</text>
+<path d="M602 192.12l8 8 -8 8 -8 -8Z" fill="#A54722"/>
+<text x="602" y="228.12" font-size="18" fill="#A54722" text-anchor="middle">83.82%</text>
+<path d="M816 136.36l8 8 -8 8 -8 -8Z" fill="#A54722"/>
+<text x="816" y="172.36" font-size="18" fill="#A54722" text-anchor="middle">84.16%</text>
+</g></svg>
