@@ -9,7 +9,7 @@ while read -r digest file; do
   if [[ ! -f "$dest" ]]; then
     tmp=$(mktemp weights/.download.XXXXXXXX)
     trap 'rm -f "$tmp"' EXIT
-    gh release download v3d-40m --repo leavesvv-source/Road-To-RL --pattern "$file" --output - > "$tmp"
+    gh release download v3d-100m --repo leavesvv-source/Road-To-RL --pattern "$file" --output - > "$tmp"
     echo "$digest  $tmp" | sha256sum -c -
     mv "$tmp" "$dest"
     trap - EXIT

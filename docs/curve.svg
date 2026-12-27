@@ -1,35 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 336" role="img" aria-label="V3d win rates on 5000 paired games per checkpoint">
-<rect width="920" height="336" rx="12" fill="#faf6ee"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 390" role="img" aria-label="V3d 10M to 100M win rates on 5000 paired games per checkpoint">
+<rect width="980" height="390" rx="12" fill="#faf6ee"/>
 <g font-family="system-ui, sans-serif">
-<text x="35" y="38" font-size="21" fill="#1E3540" text-anchor="start">V3d   /   S8GATE2</text>
-<text x="565" y="37" font-size="18" fill="#155FAB" text-anchor="middle">●   10M average</text>
-<text x="779" y="37" font-size="18" fill="#A54722" text-anchor="middle">◆   Single</text>
-<path d="M104 252.6H880" stroke="#d4cebd" stroke-dasharray="4 4"/>
-<text x="88" y="258.6" font-size="16" fill="#50605c" text-anchor="end">83.5%</text>
-<path d="M104 170.6H880" stroke="#d4cebd" stroke-dasharray="4 4"/>
-<text x="88" y="176.6" font-size="16" fill="#50605c" text-anchor="end">84.0%</text>
-<path d="M104 88.6H880" stroke="#d4cebd" stroke-dasharray="4 4"/>
-<text x="88" y="94.6" font-size="16" fill="#50605c" text-anchor="end">84.5%</text>
-<text x="174" y="309" font-size="17" fill="#50605c" text-anchor="middle">10M</text>
-<text x="388" y="309" font-size="17" fill="#50605c" text-anchor="middle">20M</text>
-<text x="602" y="309" font-size="17" fill="#50605c" text-anchor="middle">30M</text>
-<text x="816" y="309" font-size="17" fill="#50605c" text-anchor="middle">40M</text>
-<polyline points="174,232.92 388,183.72 602,164.04 816,95.16" fill="none" stroke="#155FAB" stroke-width="3.5"/>
-<circle cx="174" cy="232.92" r="6" fill="#155FAB"/>
-<text x="174" y="259.91999999999996" font-size="18" fill="#155FAB" text-anchor="middle">83.62%</text>
-<circle cx="388" cy="183.72" r="6" fill="#155FAB"/>
-<text x="388" y="213.72" font-size="18" fill="#155FAB" text-anchor="middle">83.92%</text>
-<circle cx="602" cy="164.04" r="6" fill="#155FAB"/>
-<text x="602" y="149.04" font-size="18" fill="#155FAB" text-anchor="middle">84.04%</text>
-<circle cx="816" cy="95.16" r="6" fill="#155FAB"/>
-<text x="816" y="80.16" font-size="18" fill="#155FAB" text-anchor="middle">84.46%</text>
-<polyline points="174,160.76 388,157.48 602,200.12 816,144.36" fill="none" stroke="#A54722" stroke-width="3.5"/>
-<path d="M174 152.76l8 8 -8 8 -8 -8Z" fill="#A54722"/>
-<text x="174" y="145.76" font-size="18" fill="#A54722" text-anchor="middle">84.06%</text>
-<path d="M388 149.48l8 8 -8 8 -8 -8Z" fill="#A54722"/>
-<text x="388" y="142.48" font-size="18" fill="#A54722" text-anchor="middle">84.08%</text>
-<path d="M602 192.12l8 8 -8 8 -8 -8Z" fill="#A54722"/>
-<text x="602" y="228.12" font-size="18" fill="#A54722" text-anchor="middle">83.82%</text>
-<path d="M816 136.36l8 8 -8 8 -8 -8Z" fill="#A54722"/>
-<text x="816" y="172.36" font-size="18" fill="#A54722" text-anchor="middle">84.16%</text>
+<text x="36" y="38" font-size="20" fill="#1E3540" text-anchor="start">V3d   /   S8GATE2 (5,000 games)</text>
+<text x="660" y="37" font-size="16" fill="#155FAB" text-anchor="middle">●   10M average</text>
+<text x="848" y="37" font-size="16" fill="#A54722" text-anchor="middle">◆   Single</text>
+<path d="M84 307.6H944" stroke="#d4cebd" stroke-dasharray="4 4"/>
+<text x="74" y="312.6" font-size="14" fill="#50605c" text-anchor="end">83.5%</text>
+<path d="M84 271.6H944" stroke="#d4cebd" stroke-dasharray="4 4"/>
+<text x="74" y="276.6" font-size="14" fill="#50605c" text-anchor="end">84.0%</text>
+<path d="M84 235.6H944" stroke="#d4cebd" stroke-dasharray="4 4"/>
+<text x="74" y="240.6" font-size="14" fill="#50605c" text-anchor="end">84.5%</text>
+<path d="M84 199.6H944" stroke="#d4cebd" stroke-dasharray="4 4"/>
+<text x="74" y="204.6" font-size="14" fill="#50605c" text-anchor="end">85.0%</text>
+<path d="M84 163.6H944" stroke="#d4cebd" stroke-dasharray="4 4"/>
+<text x="74" y="168.6" font-size="14" fill="#50605c" text-anchor="end">85.5%</text>
+<path d="M84 127.6H944" stroke="#d4cebd" stroke-dasharray="4 4"/>
+<text x="74" y="132.6" font-size="14" fill="#50605c" text-anchor="end">86.0%</text>
+<path d="M84 91.6H944" stroke="#d4cebd" stroke-dasharray="4 4"/>
+<text x="74" y="96.6" font-size="14" fill="#50605c" text-anchor="end">86.5%</text>
+<text x="112" y="360" font-size="14" fill="#50605c" text-anchor="middle">10M</text>
+<text x="202" y="360" font-size="14" fill="#50605c" text-anchor="middle">20M</text>
+<text x="292" y="360" font-size="14" fill="#50605c" text-anchor="middle">30M</text>
+<text x="382" y="360" font-size="14" fill="#50605c" text-anchor="middle">40M</text>
+<text x="472" y="360" font-size="14" fill="#50605c" text-anchor="middle">50M</text>
+<text x="562" y="360" font-size="14" fill="#50605c" text-anchor="middle">60M</text>
+<text x="652" y="360" font-size="14" fill="#50605c" text-anchor="middle">70M</text>
+<text x="742" y="360" font-size="14" fill="#50605c" text-anchor="middle">80M</text>
+<text x="832" y="360" font-size="14" fill="#50605c" text-anchor="middle">90M</text>
+<text x="922" y="360" font-size="14" fill="#50605c" text-anchor="middle">100M</text>
+<polyline points="112,298.96 202,277.36 292,268.72 382,238.48 472,199.6 562,238.48 652,206.8 742,156.4 832,139.12 922,130.48" fill="none" stroke="#155FAB" stroke-width="3.2"/>
+<polyline points="112,267.28 202,265.84 292,284.56 382,260.08 472,228.4 562,186.64 652,190.96 742,203.92 832,170.8 922,90.16" fill="none" stroke="#A54722" stroke-width="3.2"/>
+<circle cx="112" cy="298.96" r="5.5" fill="#155FAB"/>
+<path d="M112 260.28l7 7 -7 7 -7 -7Z" fill="#A54722"/>
+<text x="112" y="253.27999999999997" font-size="13" fill="#A54722" text-anchor="middle">84.06%</text>
+<text x="112" y="320.96" font-size="13" fill="#155FAB" text-anchor="middle">83.62%</text>
+<circle cx="202" cy="277.36" r="5.5" fill="#155FAB"/>
+<path d="M202 258.84l7 7 -7 7 -7 -7Z" fill="#A54722"/>
+<text x="202" y="251.83999999999997" font-size="13" fill="#A54722" text-anchor="middle">84.08%</text>
+<text x="202" y="299.36" font-size="13" fill="#155FAB" text-anchor="middle">83.92%</text>
+<circle cx="292" cy="268.72" r="5.5" fill="#155FAB"/>
+<path d="M292 277.56l7 7 -7 7 -7 -7Z" fill="#A54722"/>
+<text x="292" y="255.72000000000003" font-size="13" fill="#155FAB" text-anchor="middle">84.04%</text>
+<text x="292" y="307.56" font-size="13" fill="#A54722" text-anchor="middle">83.82%</text>
+<circle cx="382" cy="238.48" r="5.5" fill="#155FAB"/>
+<path d="M382 253.07999999999998l7 7 -7 7 -7 -7Z" fill="#A54722"/>
+<text x="382" y="225.48" font-size="13" fill="#155FAB" text-anchor="middle">84.46%</text>
+<text x="382" y="283.08" font-size="13" fill="#A54722" text-anchor="middle">84.16%</text>
+<circle cx="472" cy="199.6" r="5.5" fill="#155FAB"/>
+<path d="M472 221.4l7 7 -7 7 -7 -7Z" fill="#A54722"/>
+<text x="472" y="186.6" font-size="13" fill="#155FAB" text-anchor="middle">85.00%</text>
+<text x="472" y="251.4" font-size="13" fill="#A54722" text-anchor="middle">84.60%</text>
+<circle cx="562" cy="238.48" r="5.5" fill="#155FAB"/>
+<path d="M562 179.64l7 7 -7 7 -7 -7Z" fill="#A54722"/>
+<text x="562" y="172.64" font-size="13" fill="#A54722" text-anchor="middle">85.18%</text>
+<text x="562" y="260.48" font-size="13" fill="#155FAB" text-anchor="middle">84.46%</text>
+<circle cx="652" cy="206.8" r="5.5" fill="#155FAB"/>
+<path d="M652 183.96l7 7 -7 7 -7 -7Z" fill="#A54722"/>
+<text x="652" y="176.96" font-size="13" fill="#A54722" text-anchor="middle">85.12%</text>
+<text x="652" y="228.8" font-size="13" fill="#155FAB" text-anchor="middle">84.90%</text>
+<circle cx="742" cy="156.4" r="5.5" fill="#155FAB"/>
+<path d="M742 196.92l7 7 -7 7 -7 -7Z" fill="#A54722"/>
+<text x="742" y="143.4" font-size="13" fill="#155FAB" text-anchor="middle">85.60%</text>
+<text x="742" y="226.92" font-size="13" fill="#A54722" text-anchor="middle">84.94%</text>
+<circle cx="832" cy="139.12" r="5.5" fill="#155FAB"/>
+<path d="M832 163.8l7 7 -7 7 -7 -7Z" fill="#A54722"/>
+<text x="832" y="126.12" font-size="13" fill="#155FAB" text-anchor="middle">85.84%</text>
+<text x="832" y="193.8" font-size="13" fill="#A54722" text-anchor="middle">85.40%</text>
+<circle cx="922" cy="130.48" r="5.5" fill="#155FAB"/>
+<path d="M922 83.16l7 7 -7 7 -7 -7Z" fill="#A54722"/>
+<text x="922" y="76.16" font-size="13" fill="#A54722" text-anchor="middle">86.52%</text>
+<text x="922" y="152.48" font-size="13" fill="#155FAB" text-anchor="middle">85.96%</text>
 </g></svg>

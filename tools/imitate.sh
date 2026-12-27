@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 tapes=${1:?supply an authorized tapes-zenith-3.jsonl.gz file}
 out=${2:-results/imitation}
-init=${INIT:-weights/v3d-40m-single.pt}
+init=${INIT:-weights/v3d-100m-single.pt}
 [[ -s "$tapes" && -s "$init" && ! -e "$out" ]] || { echo "Check inputs and use a fresh output path." >&2; exit 1; }
 export BALATRO_FAST=1 BALATRO_COMBAT=native
 teach() { bash stage3/runenv.sh python -m stage8_v24.teach "$@"; }
