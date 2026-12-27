@@ -26,3 +26,13 @@ logs/
 *.egg-info/
 .DS_Store
 test_seeds.json
+
+!/advisor/cases/few.jsonl.gz
+!/advisor/cases/full.jsonl.gz
+
+/engine/
+/loader/
+/models/
+/native/
+/dist/
+/baseline-0.2/

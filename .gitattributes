@@ -3,3 +3,9 @@
 *.cpp text eol=lf
 *.hpp text eol=lf
 *.jpg binary
+
+advisor/*.cmd -text whitespace=cr-at-eol
+advisor/*.command text eol=lf
+advisor/**/*.lua text eol=lf
+advisor/cases/*.gz binary
+advisor/build/licences-extra/** -text -whitespace

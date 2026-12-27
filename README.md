@@ -2,9 +2,19 @@
 
 ![小丑牌与等高线](docs/cover.jpg)
 
+## 游戏内助手 · Advisor 0.4.2
+
+[**Windows x64 下载**](https://github.com/leavesvv-source/Road-To-RL/releases/download/advisor-v0.4.2/RoadAdvisor-Windows-x64-0.4.2.zip) · [**Mac Apple 芯片下载**](https://github.com/leavesvv-source/Road-To-RL/releases/download/advisor-v0.4.2/RoadAdvisor-Mac-arm64-0.4.2.zip) · [安装指南与源码](advisor/) · [发布说明](https://github.com/leavesvv-source/Road-To-RL/releases/tag/advisor-v0.4.2)
+
+在 Steam 版《小丑牌》里查看模型推荐的下一步和预估通关率。两个离线包均内置 100M 单权重和平均权重，默认使用单权重。退出游戏，解压后先运行 Check，再运行 Start。F9 单步，F10 托管，Esc 停止。
+
+0.4.2 支持在标记、轮盘、房子、鱼和琥珀橡果等 Boss 下继续给出建议，并修复了 Windows 启动器在 Steam 接续前过早关闭助手的问题。Windows 进程接续已用 Wine 模拟验证，仍待正版 Steam 真机复验。
+
+## 蓝色牌组金注 · 100M 模型
+
 在 Jackdaw 1.3.0 上玩《小丑牌》蓝色牌组金注。从模仿学习起步，一路用 PPO 练到 V3d **100M 商店步**（算上出牌弃牌等总决策超过 2.1 亿次，V3d 这一轮打了 66.9 万局全新种子）。
 
-当前发布版 **[v3d-100m](https://github.com/leavesvv-source/Road-To-RL/releases/tag/v3d-100m)** 放了两个权重和 48 秒宣传片（[Opus 版](https://github.com/leavesvv-source/Road-To-RL/releases/download/v3d-100m/Road-To-RL-Opus.mp4)）。在 5,000 局固定开发开局（S8GATE2）上：
+当前模型 **[v3d-100m](https://github.com/leavesvv-source/Road-To-RL/releases/tag/v3d-100m)** 放了两个权重和 48 秒宣传片（[Opus 版](https://github.com/leavesvv-source/Road-To-RL/releases/download/v3d-100m/Road-To-RL-Opus.mp4)）。在 5,000 局固定开发开局（S8GATE2）上：
 
 | 文件 | 类型 | 通关 | 说明 |
 |---|---|---:|---|

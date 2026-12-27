@@ -1,0 +1,10 @@
+{
+  "text": "修正值先用上一版权重的模拟对局定下，再用这两套权重各约 660 局新的模拟对局检验：单权重平均显示 93.2%，实际 94.7%；平均权重平均显示 93.1%，实际 93.5%。总体略偏保守，开局时大约少报 4 个百分点。",
+  "rule": "log-odds of clearing ante 8 given ante 7 is raised by 2.0, nothing else changes",
+  "chosen_on": "599 simulated games of the 90M average model, before any 100M game was played",
+  "checked_on": {
+    "single": {"games": 656, "won": 0.883, "shown": 0.932, "happened": 0.947, "difference_95": [-0.025, -0.004], "log_loss_raw": 0.1535, "log_loss_shown": 0.1349, "opening_shown": 0.843, "opening_happened": 0.883},
+    "average": {"games": 673, "won": 0.881, "shown": 0.931, "happened": 0.935, "difference_95": [-0.018, 0.008], "log_loss_raw": 0.1781, "log_loss_shown": 0.1666, "opening_shown": 0.844, "opening_happened": 0.881}
+  },
+  "note": "blue deck, gold stake, simulator only. shown and happened are averages over sampled decisions; intervals resample whole games"
+}
